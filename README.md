@@ -41,13 +41,15 @@
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=raju106200&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=raju106200&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=raju106200&theme=dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=raju106200&theme=dark&hide_border=true&layout=compact)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=raju106200&theme=dark&hide_border=true&layout=compact)
+
 
 ---
 

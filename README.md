@@ -38,7 +38,9 @@
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+
+![Profile Views](https://komarev.com/ghpvc/?username=raju106200&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

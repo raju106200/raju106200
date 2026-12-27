@@ -13,8 +13,6 @@
 
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rj2835314@gmail.com)
 
-# 💻 Tech Stack:
-
 ## 🛠️ Tech Stack
 
 ### Programming Languages
